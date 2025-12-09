@@ -1,0 +1,245 @@
+*{padding: 0;
+margin: 0;
+box-sizing: border-box;}
+header nav{
+    width: 100%;
+    background-color: transparent;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 30px;
+    font-size: 20px;
+    align-items: center;
+
+}
+header nav ul{
+    display: flex;
+   ;
+}
+header nav ul li{
+    list-style: none;
+    padding: 15px 10px;
+}
+header{width: 100%;
+    height: 100vh;
+  background-image: linear-gradient( rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.7) ) ,url(	https://startbootstrap.github.io/startbootstrap-grayscale/assets/img/bg-masthead.jpg);
+ background-position: center;
+ background-size: cover;
+ 
+}
+.items{ width: 60%;
+    margin: auto;
+    text-align: center;
+    padding: 100px;
+  
+}
+.items h1{
+    font-size: 100px;
+    color: #d1d1d1;
+}
+.items p{ font-size: 30px;
+    color: #d1d1d1;
+
+}
+.items button{
+    width: 30%;
+    height: 50px;
+    margin-top:  30px;
+    background-color: #64a19d;
+    border-radius: 0.1cm;
+    border: none;
+    outline: none;
+    color: white;
+}
+section .items1{ width: 100%;
+   height: 610px;
+    background-color: #151515;
+    padding: 170px;
+
+   
+} 
+section .items1 img{width: 95%;
+    padding: 30px 0px;
+
+
+}
+.div1{ width: 60%;
+    text-align: center;
+    margin: auto;
+    padding: 20px 0px;
+}
+.div1 h2{color: white;
+font-size: 35px;
+}
+.div1 p{
+color: #6c757d;
+line-height: 20px;
+}
+.boyuk{width: 100%;
+   
+    background-color: transparent;
+display: flex;
+flex-wrap: wrap;
+ margin: auto;
+ padding: 60px 0px;
+}
+.div2{ width: 80%;
+   margin: auto;
+    display: flex;
+    background-color: transparent;
+}
+.sekil img{width: 100%;
+
+}
+.yazi{
+color: #6c757d;
+    
+    padding:  80px 30px ;
+    text-align: center;
+}
+.div3{ 
+    width: 80%;
+     background-color: transparent;
+     margin: auto;
+     display: flex;
+     flex-wrap: wrap;
+     padding: 60px 40px;
+
+}
+.sekil1{
+    width: 50%;
+    background-color: transparent;
+}
+.sekil1 img{
+    width: 100%;
+}
+.yazi1{ 
+    width: 50%;
+    background-color: transparent;
+    color: #6c757d;
+    text-align: center;
+    padding: 130px 40px;
+}
+section .div4 { 
+    width: 100%;
+
+    background-image:linear-gradient(rgba(0, 0, 0, 0.1) , rgba(0, 0, 0, 0.5) ), url(https://startbootstrap.github.io/startbootstrap-grayscale/assets/img/bg-signup.jpg);
+background-position: bottom;
+background-repeat: no-repeat;
+background-size: cover;
+
+}
+.div5{
+    width: 35%;
+   height: 450px;
+    text-align: center;
+    background-color: silver;
+    color: white;
+     margin: auto;
+    
+   
+}
+.div5 i{ 
+   
+    font-size: 30px;
+    
+}
+.div5 h2{
+    font-size: 25px;
+    letter-spacing: 1px;
+    margin-bottom: 100px;
+}
+
+.div5 input{ width: 60%;
+    height: 50px;
+    padding: 20px ;
+    border-radius: 0.1cm;
+    border: none;
+    outline: none;
+    margin: auto;
+  
+  
+
+
+}
+ .div5 button {
+    width: 30%;
+    height: 50px;
+    background-color: #64a19d;
+    border-radius: 0.1cm;
+    border: none;
+    outline: none;
+   margin: auto;
+    color: white;
+
+   
+
+}
+    .div6 {
+        width: 100%;
+        height: 500px;
+        background-color: black;
+        font-size: 20px;
+        margin: auto;
+        display: flex;
+        justify-content: space-around;
+        padding: 30px 0px;
+        align-items: center;
+        
+    }
+        
+    
+.sonluq{width: 23%;
+    padding: 0px 30px;
+    height: 250px;
+    background-color: white;
+   display: inline;
+  
+    padding: 70px 10px;
+
+margin: auto;
+
+border-radius: 0.2cm;
+
+}
+.sonluq i{margin-left: 135px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-align: center;
+
+}
+.sonluq h3{text-align: center;
+    margin-bottom: 10px;
+    font-size: 15PX;
+    letter-spacing: 2px;
+   margin-bottom: 20px;
+
+
+}
+.sonluq hr{
+    width: 15%;
+    height: 3px;
+    margin: auto;
+    background-color: #64a19d;
+    border: none;
+   margin-bottom: 20px;
+
+
+
+
+}
+.sonluq a{
+     
+     margin-left: 50px;
+    margin-bottom: 20px;
+
+    font-size: 20px;
+    text-align: center;
+    color: #adb5bd;
+
+
+}
+.sonluq p{ text-align: center;
+color: #adb5bd;
+
+}

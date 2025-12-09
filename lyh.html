@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- <link rel="stylesheet" href="lyh.css"> -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>Document</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <table class="tbl" border="1"> 
+    <thead>
+        <tr>
+            <th>Ad</th>
+            <th>Soyad</th>
+            <th>Cins</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+    <td>sunay</td>
+    <td>kazimbeyli</td>
+    <td>qadin</td>
+        </tr>
+    <tbody>
+
+
+</table>
+  <!-- Demo styles
+  <style>
+    html,
+    body {
+      position: relative;
+      height: 100%;
+    }
+
+    body {
+      background: #eee;
+      font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      color: #000;
+      margin: 0;
+      padding: 0;
+    }
+
+  header  .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+  header  .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+   header .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+    <div class="container-fluid">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="./layihe.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Total.html">Total</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Kesfet.html">Keşfet</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./Contact.html">Contact</a>
+          </li>
+        
+        
+        </ul>
+        <form class="d-flex">
+
+          <i class="fa-solid fa-magnifying-glass"></i><input class="form-control me-2 bg-light" type="text" placeholder="Search...">
+          <button class="btn " type="button">Sign in</button>
+          <a href="#"><i class="fa-regular fa-heart lv2"></i></a>
+
+        </form>
+      </div>
+    </div>
+  </nav>
+  <div class="offcanvas offcanvas-start" id="demo">
+    <div class="offcanvas-header">
+
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class=" menu1 offcanvas-body">
+<h3 class="kat"><i class="fa-solid fa-clapperboard"></i>Films</h3>
+<p class="menu1-p">Limitless</p>
+<p class="menu1-p">InTime</p>
+<p class="menu1-p">Se7en</p>
+<p class="menu1-p">Lupin</p>
+<p class="menu1-p">Divergent</p>
+<p class="menu1-p">Red Notice</p>
+<p class="menu1-p">Fracture</p>
+<p class="menu1-p">Inception</p>
+<hr>
+
+<h3 class="kat"><i class="fa-solid fa-tv"></i>Series</h3>
+<p class="menu1-p">The Vampire Diaries</p>
+<p class="menu1-p">Arrow</p>
+<p class="menu1-p">Shadow Hunters</p>
+<p class="menu1-p">The Orginals</p>
+<p class="menu1-p">Sherlock holmes</p>
+<p class="menu1-p">Lucifer</p>
+<p class="menu1-p">The Crown</p>
+<hr>
+
+<h3 class="kat"><i class="fa-solid fa-puzzle-piece"></i>Cartoons</h3>
+<p class="menu1-p">Frozen</p>
+<p class="menu1-p">Garfield</p>
+<p class="menu1-p">Advanture Time</p>
+<p class="menu1-p">Winx</p>
+<p class="menu1-p">Nemo</p>
+<p class="menu1-p">Toy story</p>
+<p class="menu1-p">Angry Birds</p>
+    </div>
+  </div>
+
+
+  <button class=" btnmenu btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#demo">
+    <i class="fa-solid fa-bars"></i><span>Menu</span>
+  </button>
+
+<header>
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="ft1.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="Featured-image-1.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="img4.jpg" alt=""></div>
+      <div class="swiper-slide"><img src="img3.jpg" alt=""></div>
+      <div class="swiper-slide"><img
+          src="img2.jpg"
+          alt=""></div>
+
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+  
+  </div>
+</header>
+  <div class="modalsign">
+    <div class="active">
+      <h1>Sign in</h1>
+      <input class="name" type="text" placeholder="email or phone">
+      <input class="pass" type="password" placeholder="password">
+      <button class="btn2">Sign in</button>
+
+    </div>
+  </div>
+  <div class="trailer">
+    <div class="info">
+
+      <img src="thepresdige.jpg" alt="">
+    </div>
+
+    <div class="video">
+      <video controls muted>
+        <source src="The Prestige _ Prestij (2006) - Türkçe Altyazılı 1. Fragman _ Christian Bale, Hugh Jackman.mp4" type="video/mp4">
+      </video>
+      <button class="btn">Drama</button>
+      <button class="btn">Mystery</button>
+    </div>
+  </div>
+<div class="items">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <div class="swiper mySwiper">
+    <h1>Tv series</h1>
+    <div class="swiper-wrapper">
+      <div class=" card swiper-slide">
+        <img src="tv.avif" alt="">
+        <div class="hover">
+          <div class="div1">18+</div>
+          <h1 class="text-h1"><span>Red</span> Notice</h1>
+         
+        <p>Dram | Aksiyon | Gerilim</p>
+        <a class="rm1" href="#">Read more <i class="fa-solid fa-angle-right"></i></a>
+        <i class="fa-regular fa-heart lv1 "></i>
+        
+        </div>
+      </div>
+      <div class=" card swiper-slide"><img src="tv2rs.jpg" alt="">
+        <div class="hover">
+          <div class="div1">18+</div>
+          <h1 class="text-h1 "> Reacher</h1>
+         
+        <p>Dram | Aksiyon | Gerilim</p>
+        <a class="rm1" href="#">Read more <i class="fa-solid fa-angle-right"></i></a>
+        <i class="fa-regular fa-heart lv1"></i>
+        
+        </div>
+      </div>
+      <div class=" card swiper-slide"><img src="tv3s.jpg" alt="">
+        <div class="hover">
+          <div class="div1">18+</div>
+          <h1 class="text-h1"><span class="span1"> Shadow</span> Hunters</h1>
+         
+        <p>Dram | Aksiyon | Gerilim</p>
+        <a class="rm1" href="#">Read more <i class="fa-solid fa-angle-right"></i></a>
+        <i class="fa-regular fa-heart lv1"></i>
+        
+        </div>
+      </div>
+      <div class=" card swiper-slide"><img src="ft4s.jpg" alt="">
+        <div class="hover">
+          <div class="div1">18+</div>
+          <h1 class="text-h1 ">Lupin</h1>
+         
+        <p>Dram | Aksiyon | Gerilim</p>
+        <a class="rm1" href="#">Read more <i class="fa-solid fa-angle-right"></i></a>
+        <i class="fa-regular fa-heart lv1"></i>
+        
+        </div>
+      
+      </div>
+   
+    </div>
+   
+  </div>
+</div> 
+<div class="items2">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <div class="swiper mySwiper">
+    <h1>Films</h1>
+
+    <div class="swiper-wrapper">
+      <div class=" card swiper-slide"><img src="ft1.jpg" alt="">
+        <div class="hover">
+          <div class="div1">18+</div>
+          <h1 class="text-h1"><span>Red</span> Notice</h1>
+        
+         
+        <p>Dram | Aksiyon | Gerilim</p>
+        <a class="rm1" href="#">Read more <i class="fa-solid fa-angle-right"></i></a>
+        <i class="fa-regular fa-heart lv1"></i>
+        
+        </div>
+      </div>
+      <div class=" card swiper-slide"><img src="ft9.jpg" alt="">
+        <div class="hover">
+          <div class="div1">18+</div>
+          <h1 class="text-h1"> Fracture</h1>
+         
+        <p>Dram | Aksiyon | Gerilim</p>
+        <a class="rm1" href="#">Read more <i class="fa-solid fa-angle-right"></i></a>
+        <i class="fa-regular fa-heart lv1"></i>
+        
+        </div>
+      
+      </div>
+      <div class=" card swiper-slide"><img src="ft10.jpg" alt="">
+        <div class="hover">
+          <div class="div1">18+</div>
+          <h1 class="text-h2"> Inception</h1>
+         
+        <p>Dram | Aksiyon | Gerilim</p>
+        <a class="rm1" href="#">Read more <i class="fa-solid fa-angle-right"></i></a>
+        <i class="fa-regular fa-heart lv1"></i>
+        
+        </div>
+      
+      </div>
+      <div class=" card swiper-slide"><img src="s1.jpg" alt="">
+        <div class="hover">
+          <div class="div1">18+</div>
+          <h1 class="text-h2"><span class="span1">Pride and</span> Prejudice</h1>
+         
+        <p>Dram | Aksiyon | Gerilim</p>
+        <a class="rm1" href="#">Read more <i class="fa-solid fa-angle-right"></i></a>
+        <i class="fa-regular fa-heart lv1"></i>
+        </div>
+      </div>
+    
+    </div>
+   
+  </div>
+</div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    var swiper = new Swiper("header .mySwiper", {
+      cssMode: true,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      navigation: {
+        nextEl: "header .swiper-button-next",
+        prevEl: "header .swiper-button-prev",
+      },
+      pagination: {
+        el: "header .swiper-pagination",
+      },
+      mousewheel: true,
+      keyboard: true,
+    }); -->
+  </script>
+  <script src="lyh.js"></script>
+</body>
+
+
+</html>

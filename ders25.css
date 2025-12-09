@@ -1,0 +1,419 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+
+}
+
+.shop {
+    width: 100%;
+    padding: 30px 0px;
+    background-color: #f3f3f3;
+    position: relative;
+
+}
+
+.menu {
+    width: 100%;
+    display: flex;
+    margin-left: 10px;
+    justify-content: space-between;
+
+}
+
+.menu img {
+    width: 15%;
+    margin-right: 100px;
+    margin-left: 30px;
+
+
+
+}
+
+.menu ul li {
+    list-style: none;
+    display: inline-block;
+    margin-top: 20px;
+
+
+
+
+}
+
+.btn2 {
+    border: 1px solid rgb(58, 233, 58);
+    border-radius: 0.5cm;
+    padding: 10px 19px;
+    margin-left: 50px;
+    margin-top: 20px;
+
+}
+
+.btn1 {
+    padding: 10px;
+    margin-left: 50px;
+    margin-top: 20px;
+
+
+
+
+}
+
+.btn3 {
+    border: none;
+}
+
+.menu i {
+    font-size: 25px;
+    margin: 40px 10px 0px;
+    margin-top: 25px;
+    position: relative;
+
+}
+
+.menu a {
+
+    text-decoration: none;
+    color: #494848;
+    margin-left: 25px;
+    font-size: 20px;
+
+}
+
+.menu a:hover {
+    color: red;
+
+
+}
+
+.menu-modal {
+    width: 100%;
+    height: 1200px;
+    background-color: rgba(19, 18, 18, 0.8);
+    position: absolute;
+    top: 0px;
+    z-index: 1;
+    padding: 50px;
+    display: none;
+    
+}
+.modal{
+    width: 50%; 
+    
+   margin: auto;
+    background-color: white;
+    padding: 90px ;
+    display: block;
+}
+.modal-x{
+    width: 100%;
+    padding-left: 240px;
+
+}
+.modal-x button{
+    display: block;
+    margin-left: 200px;
+    font-size: 20px;
+    border: none;
+}
+.modal input{
+    width: 100%;
+padding: 10px;
+border: none;
+border-bottom: 1px solid #4e4b4b;
+outline: none;
+display: block;
+margin-top: 20px;
+
+}
+.modal h1{ margin-left: 20px;}
+.modal a{ width: 100%;
+    display: block;
+    background-color: #f3f3f3;
+    color:  #777;
+    text-align: center;
+    margin:20px 0px;
+    padding: 10px 0px;
+    border-radius: 0.2cm;
+
+}
+
+
+.modal p{ font-size: 20px;
+    margin-bottom: 20px;
+   color:  #777;
+}
+.basliq {
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    background-color: #f3f3f3;
+    padding: 20px 0px;
+
+}
+
+
+.basliq h1 {
+    font-size: 40px;
+}
+
+.search {
+    width: 100%;
+    font-size: 20px;
+    display: flex;
+}
+
+.search i,
+p {
+    font-size: 25px;
+    margin: 40px 10px 0px;
+}
+
+.search input {
+    width: 80%;
+    padding: 15px;
+    margin: auto;
+    display: block;
+    border: 1px solid #a5a1a1;
+    border-radius: 8px;
+    margin-top: 30px;
+    outline: none;
+
+ 
+  
+   
+
+}
+ 
+
+.search input:hover {
+    border: 1px solid #ff003c;
+    box-shadow: 2px 3px 0.2px rgba(240, 111, 111, 0.5);
+
+}
+
+.products {
+    width: 100%;
+    height: 900px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px 0px;
+    position: relative;
+    background-color: #f3f3f3;
+
+
+
+}
+
+.product {
+    width: 20%;
+   height: 300px;
+    margin: 10px;
+    padding: 20px 0px;
+    border: 1px solid #a5a1a1;
+    
+    background-color: white;
+
+
+}
+
+
+.product:hover {
+    box-shadow: 0px 0px 50px rgb(187, 188, 189);
+}
+
+
+
+.product span {
+    text-decoration: line-through;
+    margin-left: 15px;
+
+
+}
+
+.product h3 {
+    color: #ff003c;
+    margin-left: 15px;
+
+}
+
+.product h1 {
+    font-size: 20px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    margin: 15px;
+    color: #4e4b4b;
+ 
+
+
+
+}
+
+
+
+.product img {
+    width: 70%;
+    margin: auto;
+    display: block;
+    position: relative;
+
+}
+
+.product-hover {
+    width: 100%;
+    background-color: #f3f3f3;
+    z-index: 1;
+    position: absolute;
+    border: 1px solid #a5a1a1;
+    top: 348px;
+    display: none;
+    padding: 10px 0px;
+   
+}
+
+.product-hover h4 {
+    font-size: 20px;
+
+}
+
+.icon {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin: auto;
+    padding-left: 25px;
+
+
+
+}
+
+.product-hover button {
+    width: 70%;
+    padding: 14px 20px;
+    margin: 25px auto;
+    border-radius: 10px;
+    display: block;
+    border: none;
+    background-color: #ff003c;
+    color: white;
+
+
+
+}
+
+.product:hover .product-hover {
+    display: inline-block;
+    box-shadow: 0px 0px 50px rgb(187, 188, 189);
+
+}
+ .menu-kataloq{
+    width: 23%;
+    position: absolute;
+    background-color: white;
+    display: none;
+    padding: 30px;
+    border-radius: 0.3cm;
+    z-index: 1;
+left: 0px;
+top: 0px;
+    
+}
+.menu-kataloq ul li{ 
+    list-style: none;
+}
+.menu-kataloq img{
+   
+    margin-top: 20px;
+    margin-bottom: -6px;
+    margin-left: 10px;
+}
+.menu-kataloq span{
+   font-size: 16px;
+   font-weight: 500;
+   color: #323232;
+   letter-spacing: -0.02em;
+  
+
+} 
+.menu-kataloq button{
+    align-items: center;
+    display: flex;
+    height: 25px;
+    justify-content: center;
+    width: 20px;
+   border: none;
+   color: #c7bfbf;
+    margin-left: auto;
+    margin-top: -22px;
+    background-color: white;
+}
+ul li :hover{
+    color: red;
+
+}
+.productAbout{
+    width: 100%;
+    height: 100vh;
+    background-color:rgba(0, 0, 0, 0.726);
+    position: fixed;
+    top: 0;
+    display: none;
+}
+.productAbout .content{
+    width: 80%;
+   padding: 20px;
+    background-color: white;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+
+}
+.productAbout .content .slider{
+    width: 25%;
+    border: 1px solid;
+   padding: 20px;
+
+
+}
+.productAbout .content .slider img{
+    width: 100%;
+}
+.productAbout .content .slider .images img{
+    width: 50px;
+}
+.productAbout .content .slider .images {
+  
+    display: flex;
+}
+.productAbout .content .about{
+    width: 75%;
+    padding: 0px 10px;
+}
+.productAbout .content .about h2 ,.productAbout .content .about span{
+    margin-bottom: 15px;
+    display: block;
+
+}
+.sebete-at{
+    background-color: #ff003c;
+    padding: 10px;
+    border: none;
+    color: white;
+    margin-top: 10px;
+    cursor: pointer;
+
+}
+.productAbout .fa-xmark{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: white;
+    cursor: pointer;
+}

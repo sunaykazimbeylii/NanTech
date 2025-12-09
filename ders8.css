@@ -1,0 +1,811 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header nav {
+    width: 100%;
+
+    padding: 50px 0px;
+    position: sticky;
+    z-index: 100;
+    background-color: transparent;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+header nav a {
+    font-size: 15px;
+    color: white;
+    margin-left: 40px;
+    text-decoration: none;
+    display: flex;
+
+
+}
+
+
+
+nav ul {
+    display: flex;
+
+}
+
+nav ul li {
+    list-style: none;
+    text-decoration: none;
+    padding-right: 5px;
+    color: white;
+
+}
+
+nav ul li:hover {
+    color: blue;
+}
+
+.menu {
+    width: 130px;
+    height: 0px;
+    background-color: black;
+    position: absolute;
+    bottom: 200px;
+    opacity: 0;
+    transition: 0.5s;
+    color: white;
+    padding: 15px 10px;
+}
+
+.homepage:hover .menu {
+    opacity: 1;
+    top: 100px;
+    height: 150px;
+
+}
+
+.menu p {
+    margin-top: 20px;
+
+}
+
+.menu1 {
+    width: 130px;
+    height: 0px;
+    background-color: black;
+    position: absolute;
+    bottom: 200px;
+    opacity: 0;
+    transition: 0.5s;
+    color: white;
+    padding: 15px 10px;
+}
+
+.pages:hover .menu1 {
+    opacity: 1;
+    top: 100px;
+    height: 150px;
+
+}
+
+.menu1 p {
+    margin-top: 10px;
+}
+
+
+header {
+    width: 100%;
+    height: 100vh;
+    background-image: url(https://technext.github.io/bingo/images/slider/slider-bg-2.jpg);
+    background-size: cover;
+}
+
+.items {
+    width: 50%;
+    margin: auto;
+    color: white;
+    text-align: center;
+    padding: 60px;
+    margin-top: 120px;
+
+
+}
+
+@keyframes hereket {
+    from {
+        top: 600px;
+    }
+
+    to {
+        top: 0px;
+        opacity: 1;
+    }
+}
+
+.items h1 {
+    padding: 20px;
+    font-size: 45px;
+    animation-duration: 1s;
+    opacity: 0;
+    animation-timing-function: linear;
+    position: relative;
+    animation-fill-mode: forwards;
+    animation-name: hereket;
+
+
+}
+
+.items p {
+    animation-name: hereket;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    opacity: 0;
+    animation-timing-function: linear;
+    position: relative;
+    animation-fill-mode: forwards;
+}
+
+.items a {
+    width: 30%;
+    border-radius: 1cm;
+    padding: 14px;
+    background-color: #18b7ff;
+    text-decoration: none;
+    color: white;
+    margin: auto;
+    display: block;
+    margin-top: 40px;
+    animation-duration: 1s;
+    animation-delay: 1.5s;
+    opacity: 0;
+    animation-timing-function: linear;
+    position: relative;
+    animation-fill-mode: forwards;
+    animation-name: hereket;
+
+
+}
+
+.boyuk {
+    width: 100%;
+}
+
+.sekil {
+    width: 30%;
+    padding-left: 40px;
+}
+
+.div1 {
+    width: 35%;
+    text-align: center;
+    padding-top: 60px;
+    margin: auto;
+}
+
+.div1 p {
+    margin: 30px 0px;
+    color: #6c757d;
+
+}
+
+.div1 hr {
+    width: 20%;
+    height: 2px;
+    margin: 50px auto;
+    background-color: #6c757d;
+    border: none;
+
+
+}
+
+.div1s {
+    width: 100%;
+    padding: 70px 50px;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.sekil {
+    margin-left: 70px;
+
+}
+
+.item {
+    width: 64%;
+    display: flex;
+    flex-wrap: wrap;
+
+
+    background-color: white;
+    color: black;
+    justify-content: space-around;
+
+}
+
+.yazi i {
+    color: white !important;
+    padding: 20px;
+    border-radius: 100%;
+    background-color: #18b7ff;
+    transition: 0.5s;
+}
+
+.yazi:hover {
+    box-shadow: 0px 0px 50px rgb(190, 210, 221);
+}
+
+.yazi:hover i {
+    background-color: white;
+    color: #18b7ff !important;
+}
+
+.yazi {
+    width: 40%;
+    border: 1px solid #e7e6e6;
+
+    text-align: center;
+    padding: 30px;
+    position: relative;
+    background-color: white;
+    transition: 1s;
+}
+
+.yazi h1 {
+    margin: 20px 0px;
+}
+
+.yazi p {
+    color: #6c757d;
+    line-height: 20px;
+    font-size: 17px;
+}
+
+.yazi:hover .item1 {
+    background-color: #eee;
+    ;
+    opacity: 0.9;
+
+
+
+}
+
+.boyuk1 {
+    width: 100%;
+
+    background-color: #f7f7f7
+}
+
+.divv {
+    width: 40%;
+    text-align: center;
+
+    padding: 60px 0px;
+    margin: auto
+}
+
+.divv h1 {
+    font-size: 40px;
+}
+
+.divv p {
+    color: #6c757d;
+    margin: 30px;
+
+
+}
+
+.divv hr {
+    width: 20%;
+    height: 2px;
+    margin: 15px auto;
+    background-color: #6c757d;
+    border: none
+}
+
+.div2 {
+    width: 100%;
+    display: flex;
+    padding: 0px 50px;
+}
+
+.yazi1 {
+    width: 75%;
+
+    font-size: 15px;
+    padding: 0px 60px;
+
+}
+
+.yazi1 i {
+    margin: 10px 15px;
+    color: #6c757d;
+
+}
+
+.yazi1 p {
+    margin: 10px 0px;
+    color: #6c757d;
+
+
+}
+
+.yazi1 ul li {
+    display: flex;
+}
+
+.sekil1 {
+    margin: 0px 20px;
+
+}
+
+.yazi1 a {
+    width: 30%;
+    border-radius: 1cm;
+    font-size: 12px;
+    background-color: #18b7ff;
+    text-decoration: none;
+    color: white;
+    padding: 15px 30px;
+    display: block;
+    margin: 15px 40px;
+
+
+
+}
+
+.div3 {
+    width: 100%;
+    background-image: url(https://technext.github.io/bingo/images/call-to-action/call-to-action-bg-2.jpg);
+    background-size: cover;
+    padding: 100px 0px;
+
+}
+
+.div3s {
+    width: 40%;
+    margin: auto;
+    text-align: center;
+    color: white;
+
+}
+
+.div3s h1 {
+    font-size: 30px;
+
+}
+
+.div3s p {
+    margin: 30px 0px;
+}
+
+.div3s a {
+    width: 30%;
+    display: block;
+    margin: auto;
+    border-radius: 1cm;
+    background-color: #18b7ff;
+    text-decoration: none;
+    color: white;
+    padding: 10px 30px;
+
+
+
+}
+
+.div4 {
+    width: 100%;
+
+    background-color: white;
+    padding: 60px 0px;
+
+}
+
+.div4s {
+    width: 50%;
+    margin: auto;
+
+    text-align: center;
+
+
+
+}
+
+.div4s p {
+    color: #6c757d;
+    margin: 20px;
+
+}
+
+.items4 {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0px 180px;
+
+
+}
+
+.item4 {
+    width: 20%;
+
+    text-align: center;
+
+
+}
+
+.item4 i {
+    font-size: 30px;
+    display: block;
+    color: rgb(78, 78, 241);
+
+}
+
+.item4 span {
+    font-size: 30px;
+
+    display: block;
+    margin: 15px 0px;
+
+}
+
+.items4 h3 {
+    color: #6c757d;
+
+}
+
+.items8 {
+    width: 100%;
+    padding: 150px 0px;
+    margin: auto;
+
+}
+
+.item8 {
+    width: 100%;
+
+    background-color: #28abe3;
+    text-align: center;
+
+}
+
+.item8 i {
+    margin-top: 30px;
+    font-size: 30px;
+    color: white;
+
+}
+
+.item8 p {
+    margin: 30px 0px;
+    color: white;
+    line-height: 30px;
+
+}
+
+.item8-img {
+    width: 150px;
+    display: inline-block;
+    margin: auto;
+    position: relative;
+    bottom: -120px;
+}
+
+.item8-img img {
+    width: 100%;
+
+    border-radius: 100%;
+
+
+
+}
+
+.item8s {
+    width: 100%;
+    margin-bottom: 60px;
+
+}
+
+
+.div5 {
+    width: 100%;
+
+    background-color: #f6f6f6;
+}
+
+.div5s {
+    width: 50%;
+    padding-top: 50px;
+
+    background-color: transparent;
+    margin: auto;
+    text-align: center;
+
+}
+.div5s p{ color: #848484;
+ font-family: Arial, Helvetica, sans-serif;
+}
+.div5s hr {
+    width: 10%;
+    height: 2px;
+    margin: 15px auto;
+    background-color: rgb(77, 73, 73);
+    border: none;
+}
+
+.div6 {
+    width: 100%;
+    padding: 50px 0px;
+    display: flex;
+    justify-content: space-around;
+
+
+}
+
+.div6s {
+    width: 80%;
+
+    margin: auto;
+    padding: 15px;
+
+
+}
+
+.div6s img {
+    width: 100%;
+}
+
+.div7 {
+    width: 30%;
+
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    justify-content: space-around;
+    text-align: center;
+}
+.div7s p{ color: #848484;
+    font-family: Arial, Helvetica, sans-serif; }
+
+.div7s a {
+
+    border-radius: 1cm;
+    background-color: #18b7ff;
+    text-decoration: none;
+    color: white;
+    padding: 20px 42px;
+    margin-top: 30px;
+    display: block;
+    margin: auto;
+
+}
+
+.div3s a {
+    width: 30%;
+    border-radius: 1cm;
+    background-color: #18b7ff;
+    text-decoration: none;
+    color: white;
+    padding: 20px 25px;
+
+}
+
+.div7s p {
+    padding: 10px 0px;
+}
+
+.div7s h1 {
+    padding: 10px 0px;
+}
+
+nav i {
+    font-size: 30px;
+    color: white !important;
+    display: none !important;
+
+}
+
+/* footer.footer-top{ width: 100%;
+
+display: flex;
+flex-wrap: wrap;
+
+}
+.item-footer{width: 20%;
+color: white;margin: auto;
+
+}
+.item-footer p{ margin-top: 15px;} */
+@media(max-width:768px) {
+    nav ul {
+        display: none;
+    }
+
+    .items {
+        width: 100%;
+        margin: 30px 0px;
+        padding: 0px;
+    }
+
+    .items h1 {
+        font-size: 60px;
+    }
+
+    .items p {
+        font-size: 23px;
+    }
+
+    .items a {
+        width: 52%;
+        font-size: 24px;
+    }
+
+    nav i {
+        display: block !important;
+    }
+
+    .div1 {
+        width: 100%;
+    }
+
+    .div1 h1 {
+        font-size: 30px;
+    }
+
+    .div1 p {
+        font-size: 20px;
+    }
+
+    .div1s {
+        width: 100%;
+        padding: 0px;
+
+
+    }
+
+    .item {
+        width: 100%;
+        padding: 20px;
+
+    }
+
+    .sekil {
+        width: 100%;
+        margin-left: 0px;
+    }
+
+    .yazi {
+        width: 100%;
+        margin-top: 30px;
+
+
+
+    }
+
+    .divv {
+        width: 100%;
+        padding: 0px;
+    }
+
+    .sekil1 img {
+        max-width: 100%;
+        margin: 0px;
+    }
+
+    .div2 {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .boyuk1 {
+        width: 100%;
+        padding: 0px;
+        margin: 0px;
+
+    }
+
+    .yazi1 {
+        width: 100%;
+        font-size: 20px;
+        padding: 0px;
+    }
+
+    .yazi1 a {
+        width: 80%;
+        font-size: 22px;
+
+
+    }
+
+    .div3s {
+        width: 100%;
+        font-size: 20px;
+
+    }
+
+    .div3s a {
+        width: 40%;
+
+
+        font-size: 20px;
+    }
+
+    .div4s {
+        width: 100%;
+        font-size: 25px;
+    }
+
+    .items4 {
+        padding: 0px;
+    }
+
+    .item4 {
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .item8 {
+        font-size: 20px;
+    }
+
+    .item8 p {
+        font-size: 20px;
+        margin: 0px;
+
+    }
+
+    .item8-img {
+        bottom: -170px;
+
+
+    }
+
+    .item8s {
+        height: 200px;
+    }
+
+    .items8 {
+        padding: 0px;
+
+    }
+
+    .div5s {
+        width: 100%;
+        font-size: 22px;
+
+    }
+
+    .div6 {
+        flex-wrap: wrap;
+    }
+
+    .div7 {
+        width: 100%;
+        font-size: 22px;
+    }
+
+    .div7s a {
+        width: 40%;
+        display: flex;
+      padding: 17px 28px;
+        justify-content: flex-start;
+    margin: 0px;
+    }
+
+    .div6s {
+        width: 100%;
+       
+    }
+    .div7s{ text-align: left;
+        margin:  0px 15px;
+        font-size: 16px;
+    
+    }
+
+
+}

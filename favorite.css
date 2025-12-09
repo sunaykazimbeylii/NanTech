@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .navbar{
+    padding: 15px;
+    background-color: #000 !important;
+  }
+  body{
+    background-color: #000;
+  }
+  
+  .navbar-nav  {
+    font-size: 17px;
+    margin: auto 40%;
+    text-align: center;
+   
+  }
+  .navbar-nav li{
+    margin-left: 5px;
+  }
+  .btnmenu{
+    color:#e5bf4a ;
+    margin-top: -50px;
+    margin-left: -71px imortant!;
+    position: absolute;
+  
+  }
+  .fa-heart{
+    color: white;
+    font-size: 23px;
+    margin-left: 10px;
+    margin-top: 10px;
+  }
+  .modalsign{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 62px;
+    padding-top: 100px;
+    z-index: 1000;
+    background-color: rgba(0, 0, 0, 0.616);
+    display: none;
+  }
+  .menu{
+    background-color: #020202;
+    width: 100%;
+    height: 0;
+    z-index: 10000;
+    position: absolute;
+    overflow-x: scroll;
+    transition: 2sn; 
+  }
+  .active {
+    width: 35%;
+    height: 500px;
+    background-color: #020202;
+    margin: auto;
+    padding: 50px 0px;
+    border-radius: 0.3cm;
+    top: 126px;
+    left: 30%;
+    text-align: center;
+    filter: opacity(93%);
+  
+  }
+  .name,
+  .pass {
+      margin-top: 20px;
+      width: 80%;
+      background-color: #363535;
+      padding: 10px 5px;
+  }
+  
+  .btn2 {
+      margin-top: 40px;
+      width: 80%;
+      background-color: #e5bf4a !important;
+      padding: 10px 5px;
+      font-weight: 500;
+      color: white;
+      outline: none;
+      border: none;
+  
+  }
+  .active h1 {
+    text-align: start;
+    margin: 20px;
+    margin-left: 54px;
+    font-weight: 600;
+    color: white;
+    
+  }
+  #demo{
+    background-color: #1f1e1e;
+    color: white;
+  }
+  
+  .collapse .btn {
+    width: 30%;
+    padding: 7px;
+    font-weight: 500;
+    color: white !important;
+    background-color: black;
+    border: 1px solid #e5bf4a;
+  
+  }
+  .collapse .form-control {
+    padding: 5px 40px;
+    border: none;
+    border-radius:0.5cm ;
+    border-bottom: 1px solid black;
+    background-color:white !important;
+    outline: none;
+    color: #1f1e1e!important;
+  }
+  .fa-magnifying-glass{
+    color:rgb(110, 105, 105);
+    font-size: 20px;
+    top: 0;
+    position: absolute;
+    margin-top: 25px;
+    margin-left: 5px;
+    padding: 2px;
+  }
+  .favorite{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    
+  
+
+  }
+  .fav{
+    width: 20%;
+    height: 300px;
+    background-color: #e5bf4a;
+    margin-top: 20px;
+    text-align: center;
+    /* padding: 10px; */
+    display: block;
+    font-family: monospace;
+    
+  }
+  .lv2{
+    color: white;
+    font-size: 23px;
+    margin-left: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    background-color: black;
+}
+  .fav img{
+    width: 50%;
+    height: 80%;
+    object-fit: cover;
+    object-position: top;
+   text-align: center;
+
+  }

@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(https://startbootstrap.github.io/startbootstrap-business-casual/assets/img/bg.jpg);
+
+}
+
+header .basliq {
+    width: 100%;
+    padding-top: 60px;
+    height: 300px;
+    text-align: center;
+    color: white;
+
+}
+
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    background-color: #2e170f;
+}
+
+nav ul li {
+
+    list-style: none;
+
+    padding: 30px 15px;
+    transition: 0.5s;
+
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+ ul li a:hover {
+    color: red;
+
+}
+
+header .basliq h1 {
+    color: #d59a50;
+}
+
+.basliq p {
+    font-size: 80px;
+}
+
+.item {
+    width: 60%;
+    height: 450px;
+    margin: auto;
+    margin-right: 40px;
+    position: relative;
+    padding-right: 50px;
+
+}
+
+.item img {
+    width: 100%;
+    height: 100%;
+    border-radius: 0.3cm;
+
+}
+
+.item1 {
+    width: 60%;
+    height: 350px;
+    background-color: #f6e1c5;
+    position: absolute;
+    top: 40px;
+    border-radius: 0.5cm;
+    left: -180px;
+    text-align: center;
+    padding: 10px 30px;
+
+
+
+}
+
+.item1 h1 {
+    font-size: 40px;
+
+    padding: 20px 0px;
+
+}
+
+.item1 p {
+    line-height: 30px;
+    padding-top: 20px;
+
+}
+
+.item1 a {
+    width: 30%;
+    font-size: 15px;
+    padding: 20px;
+    bottom: -10px;
+    background-color: #d59a50;
+    text-decoration: none;
+    position: absolute;
+    left: 160px;
+    color: black;
+
+}
+
+section.div1 {
+    width: 100%;
+    height: 400px;
+    background-color: #d59a50;
+    margin: 100px 0px;
+    opacity: 0.9;
+    padding: 50px 0px;
+
+}
+
+.div1s {
+    width: 60%;
+    height: 300px;
+    background-color: #f6e1c5;
+    margin-top: 40px;
+    margin: auto;
+    text-align: center;
+    border-radius: 0.3cm;
+    padding: 30px 0px;
+    outline: 5px solid #f5a647;
+ 
+}
+
+.div1s h2 {
+    padding-bottom: 20px;
+    font-size: 30px;
+
+}
+
+.div1 p {
+    line-height: 30px;
+
+}
+
+footer {
+    width: 100%;
+    height: 100px;
+    opacity: 0.9;
+    background-color: #2e170f;
+    text-align: center;
+    color: white;
+    padding-top: 40px;
+}

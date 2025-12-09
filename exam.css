@@ -1,0 +1,212 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.join {
+    width: 30%;
+    padding: 20px 0px;
+    background-color: rgb(240, 236, 234);
+    text-align: center;
+    margin: 150px auto;
+    border-radius: 0.2cm;
+    box-shadow: 0px 0px 50px rgb(122, 121, 121);
+}
+
+.join h1 {
+    margin-bottom: 30px;
+}
+
+.join input {
+    width: 70%;
+    border: 1px solid rgb(88, 88, 88);
+    border-radius: 0.3cm;
+    padding: 10px 5px;
+    margin: 5px 0px;
+}
+
+.join .btn1 {
+    width: 70%;
+    border: 1px solid black;
+    border-radius: 0.3cm;
+    padding: 10px 5px;
+    margin: 5px 0px;
+    background-color: green;
+    color: white;
+}
+
+.exam {
+    width: 80%;
+    background-color: blue;
+    margin: 150px auto;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0px;
+    box-shadow: 0px 0px 50px rgb(12, 12, 12);
+    border-radius: 0.3cm;
+}
+
+.questions {
+    width: 45%;
+    padding: 10px 0px;
+}
+
+.question {
+    width: 90%;
+    height: 60px;
+    background-color: rgb(17, 0, 255);
+    box-shadow: 3px 5px;
+    border: 1px solid;
+    margin: auto;
+    border-radius: 0.1cm;
+    text-align: center;
+    padding-top: 10px;
+}
+
+.answers {
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.answer {
+    width: 40%;
+    height: 40px;
+    border: 1px solid rgb(97, 96, 96);
+    margin-top: 5px;
+    border-radius: 0.1cm;
+}
+
+.information {
+    width: 45%;
+    text-align: center;
+}
+
+.information h2 {
+    margin: 5px 0px;
+}
+
+.nomreler {
+    width: 100%;
+    margin: 10px 0px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.geri {
+    width: 10%;
+    height: 40px;
+    border-radius: 1cm;
+    margin-left: 20px;
+}
+
+.say {
+    width: 8%;
+    height: 40px;
+    padding: 10px 0px;
+    background-color: rgb(3, 3, 66);
+    margin: auto;
+    text-align: center;
+    border-radius: 100%;
+    color: white;
+}
+
+.ireli {
+    width: 10%;
+    height: 40px;
+    border-radius: 1cm;
+    margin-left: 70%;
+}
+
+.time {
+    width: 80%;
+    padding: 10px;
+    background-color: blue;
+    margin: 10px auto;
+    border-radius: 0.2cm;
+    border: 1px solid;
+
+}
+
+.items {
+    width: 80%;
+    text-align: left;
+    margin-left: 20px;
+}
+
+.items p {
+    margin: 20px 0px;
+}
+.items h3 p{ margin-left: 102px;
+    margin-top: -22px;
+
+}
+.items .btn2 {
+    width: 25%;
+    padding: 10px 0px;
+    background-color: green;
+    outline: none;
+    border-radius: 0.3cm;
+    border: none;
+    box-shadow: 2px 1px;
+    margin-top: 50px;
+    margin-left: 10px;
+}
+
+.items .btn3 {
+    width: 25%;
+    background-color: red;
+    padding: 10px 0px;
+    border-radius: 0.3cm;
+    outline: none;
+    border: none;
+    box-shadow: 2px 1px;
+    margin-top: 20px;
+    margin-left: 10px;
+
+}
+.result{
+    width: 40%;
+    height: 200px;
+    background-color: blue;
+    border-radius: 0.2cm;
+    margin: 100px auto;
+    display: none;
+    box-shadow: 0px 0px 50px rgb(12, 12, 12);
+    color: white;
+    padding: 10px 0px;
+
+}
+.result h1{
+    text-align: center;
+}
+.result p{
+    margin-top: 6px;
+    margin-left: 5px;
+}
+ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  ul li  {
+    cursor: pointer;
+    
+  }
+  ul li .answer {
+   
+    background-color: green;
+    color: green;
+    
+  }
+ ul li{
+    width: 100px;
+    border: 1px solid white;
+    margin-bottom: 5px;
+    padding: 5px;
+    
+ }

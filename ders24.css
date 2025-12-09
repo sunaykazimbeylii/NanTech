@@ -1,0 +1,47 @@
+.item {
+    width: 40%;
+    height: 500px;
+    background-color: grey;
+    margin: auto;
+    background-image: url(https://previews.123rf.com/images/freedommaster/freedommaster1609/freedommaster160900112/63867437-big-green-round-wall-clock-without-arrows.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+
+}
+
+.saniye {
+    width: 0.6%;
+    height: 170px;
+    background-color: black;
+    position: absolute;
+    left: 47%;
+    top: 15%;
+    margin: auto;
+    /* transform: rotate(180deg); */
+    transform-origin: bottom;
+}
+
+.deqiqe {
+    width: 0.6%;
+    height: 140px;
+    background-color: rgb(59, 58, 58);
+    position: absolute;
+    left: 47%;
+    top: 21%;
+    margin: auto;
+    /* transform: rotate(90deg); */
+    transform-origin: bottom;
+}
+
+.saat {
+    width: 0.6%;
+    height: 100px;
+    background-color: orange;
+    position: absolute;
+    left: 47%;
+    top: 29%;
+    margin: auto;
+    /* transform: rotate(270deg); */
+    transform-origin: bottom;
+}

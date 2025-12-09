@@ -1,0 +1,12 @@
+.boyuk{ width: 70%;
+    background-color: indianred;
+    height: 400px;
+margin: auto;
+display: flex;
+}
+.kicik{width: 25%;
+    height: 200px;
+    background-color: orchid;
+    margin: auto;
+
+}

@@ -1,0 +1,355 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black;
+}
+.navbar{
+    padding: 15px;
+    background-color: transparent !important;
+  }
+  body{
+    background-color: #000;
+    color: white;
+  }
+
+  .navbar-nav  {
+    font-size: 17px;
+    margin: auto 40%;
+    text-align: center;
+   
+  }
+  .navbar-nav li{
+    margin-left: 5px;
+    position: relative;
+    
+  }
+  .collapse .navbar-nav .nav-item .nav-link::after {
+    content: " ";
+    position: absolute;
+    width: 0%;
+    height: 1px;
+    background-color: #e5bf4a;
+    left: 0;
+    bottom: -4px;
+    transition: 1s;
+  
+  }
+  .collapse .navbar-nav .nav-item .nav-link:hover::after {
+    width: 100%;
+  }
+  .collapse .navbar-nav .nav-item .nav-link:hover{
+    color: #e5bf4a;
+    }
+  .btnmenu{
+    color:#e5bf4a ;
+    margin-top: -50px;
+    margin-left: -71px imortant!;
+    position: absolute;
+  
+  }
+  .fa-heart{
+    color: white;
+    font-size: 23px;
+    margin-left: 10px;
+    margin-top: 10px;
+  }
+  .modalsign{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    top: 62px;
+    padding-top: 100px;
+    z-index: 1000;
+    background-color: rgba(0, 0, 0, 0.616);
+    display: none;
+  }
+  .menu{
+    background-color: #020202;
+    width: 100%;
+    height: 0;
+    z-index: 10000;
+    position: absolute;
+    overflow-x: scroll;
+    transition: 2sn; 
+  }
+  .active {
+    width: 35%;
+    height: 500px;
+    background-color: #020202;
+    margin: auto;
+    padding: 50px 0px;
+    border-radius: 0.3cm;
+    top: 126px;
+    left: 30%;
+    text-align: center;
+    filter: opacity(93%);
+  
+  }
+  .name,
+  .pass {
+      margin-top: 20px;
+      width: 80%;
+      background-color: #363535;
+      padding: 10px 5px;
+  }
+  
+  .btn2 {
+      margin-top: 40px;
+      width: 80%;
+      background-color: #e5bf4a !important;
+      padding: 10px 5px;
+      font-weight: 500;
+      color: white;
+      outline: none;
+      border: none;
+  
+  }
+  .active h1 {
+    text-align: start;
+    margin: 20px;
+    margin-left: 54px;
+    font-weight: 600;
+    color: white;
+    
+  }
+  #demo{
+    background-color: #1f1e1e;
+    color: white;
+  }
+  
+  .collapse .btn {
+    width: 30%;
+    padding: 7px;
+    font-weight: 500;
+    color: white !important;
+    background-color: black;
+    border: 1px solid #e5bf4a;
+  
+  }
+  .collapse .form-control {
+    padding: 5px 40px;
+    border: none;
+    border-radius:0.5cm ;
+    border-bottom: 1px solid black;
+    background-color: rgb(14 13 13) !important;
+    outline: none;
+    color: white!important;
+  }
+  .fa-magnifying-glass{
+    color:rgb(110, 105, 105);
+    font-size: 20px;
+    top: 0;
+    position: absolute;
+    margin-top: 25px;
+    margin-left: 5px;
+    padding: 2px;
+  }
+  .items{
+    width: 70%;
+    /* height: 100vh; */
+    margin: auto;
+    background-color: #0b0b0b;
+    color: white !important;
+    padding: 0px 20px;
+    padding: 20px;
+    line-height: 18px;
+    color: #fff;
+   
+  }
+  .basliq{
+    width: 100%;
+    display: flex;
+    padding: 20px;
+    font-size: 20px;
+    color: #e5bf4a;
+    
+  }
+  .items .basliq h6{
+    margin-left:9px ;
+  }
+.inp{
+  width: 100%;
+  padding: 10px;
+  margin: 10px;
+  background-color: rgb(14 13 13) !important;
+  outline: none;
+  border:0.5px solid #0e0d0d ;
+  color: white;
+  transition: 1sn;
+}
+.inp:hover{
+  border: 0.5px solid #e5bf4a ;
+}
+.items h3{
+  font-size: 17px;
+  font-weight: 400;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.items h2{
+  font-size: 17px;
+  font-weight: 400;
+ color: #e5bf4a;
+ margin-left: 20px;
+
+
+}
+.items span{
+  font-size: 20px;
+ color: #e5bf4a;
+}
+.items2 {
+  width: 100%;
+  display: flex;
+  
+}
+.elaqe{
+  width: 45%;
+  margin-right: 20px;
+  padding: 20px;
+}
+.elaqe ul {
+  list-style: none;
+}
+.elaqe ul  li{
+  margin-top: 7px;
+  transition: 3s;
+}
+
+.elaqe ul li i{
+  margin-right: 10px;
+  color: #e5bf4a;
+  transition: 3s;
+
+}
+.elaqe ul li span{
+  font-size: 15px;
+
+}
+.elaqe h3{
+  font-family: "Catamaran", sans-serif;
+  font-weight: 500;
+  font-size: 25px; 
+  margin-left: 34px;
+  margin-top: 10px;
+  color: #e5bf4a;
+}
+.elaqe p{
+  color: rgb(105, 105, 105);
+  margin-left: 34px;
+
+
+}
+.unvan{
+  width: 45%;
+  padding: 20px;
+}
+.unvan h3{
+  font-weight: 500;
+  font-size: 25px; 
+  margin-left: 34px;
+  margin-top: 10px;
+  color: #e5bf4a;
+ 
+}
+.unvan h3 i{
+  margin-right: 5px;
+
+}
+.siteler{
+  width: 20%;
+  display: flex;
+  
+}
+.siteler i{
+  font-size: 16px;
+  border: 1px solid #e5bf4a;
+  border-radius: 100%;
+  padding: 10px;
+  color: #e5bf4a;
+  background-color: #0b0b0b;
+  transition: 10sn;
+  margin-left: 29px;
+  margin-top: 20px;
+}
+.siteler i:hover{
+  color: white;
+  border: 1px solid #070707;
+  background-color: #e5bf4a;
+
+}
+.basliq:hover {
+  color: white;
+}
+@media(max-width:768px) {
+  body{
+    margin: auto;
+    width: 100%;
+  }
+  .items{
+    width: 100%;
+   padding: 40px;
+  }
+  iframe{
+    width: 100%;
+    height: 50%;
+  }
+  .elaqe{
+    padding: 0px;
+  }
+  .elaqe p{
+    font-size: 12px;
+    margin-left: 10px;
+  }
+  .elaqe h3{
+    margin-left: 10px;
+    font-size: 14px;
+  }
+  .unvan{
+    padding: 0px;
+  }
+  .unvan h3{
+    margin-left: 10px;
+    font-size: 14px;
+  }
+  .elaqe ul li {
+    margin-left:-27px;
+    font-size: 14px;
+}
+.siteler{
+  width: 10%;
+}
+.siteler i{
+  font-size: 15px;
+}
+  button .navbar-toggler{
+  padding: 0px;
+}
+.collapse{
+  display: flex !important;
+  justify-content: end;
+}
+.collapse .form-control{
+  display: none;
+}
+.fa-magnifying-glass{
+  display: none;
+}
+ .navbar-nav {
+  display: flex;
+  margin: 0px;
+}
+.collapse .btn{
+  width: 80%;
+}
+.navbar-nav{
+  display: none !important;
+}
+.navbar{
+  padding: 0px;
+}
+}

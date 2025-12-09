@@ -1,0 +1,13 @@
+ul { padding: 0px;
+    list-style: none;
+
+}
+ul li{ background-color: silver;
+    border: 1px solid #222;
+    padding: 10px;
+    margin-bottom: 20px;
+    height: 10px;
+    overflow: hidden;
+
+
+}

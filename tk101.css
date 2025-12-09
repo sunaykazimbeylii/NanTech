@@ -1,0 +1,81 @@
+.tesdiq{
+    width: 50%;
+    background-color: moccasin;
+    height: 300px;
+    margin: auto;
+    display: none;
+    text-align: center;
+
+}
+.beli{
+    width: 100px;
+    height: 25px;
+    background-color: green;
+    padding: 20px;
+    margin: auto;
+}
+.xeyr{
+    width: 100px;
+    height: 25px;
+    background-color: red;
+    padding: 20px;
+    margin: auto;
+}
+.addpg{
+             width: 50%;
+    background-color: moccasin;
+    height: 300px;
+    margin: auto;
+    display: none;
+    text-align: center;
+}
+ input{
+   width: 20%;
+   padding: 10px;
+   margin: 5px auto;
+}
+ .add{
+    width: 20%;
+    padding: 10px;
+    margin: 5px auto;
+ }
+ .edit-btn{
+    width: 100%;
+    background-color: rgb(131, 231, 131);
+    padding: 10px;
+    margin: 5px auto;
+    border: 0.5px solid rgb(172, 169, 169);
+
+ }
+ .editpg{
+    width: 50%;
+    background-color: moccasin;
+    height: 300px;
+    margin: auto;
+    display: none;
+    text-align: center;
+}
+.editpg input{
+    width: 70%;
+    padding: 10px;
+    margin: 5px auto;
+}
+.editpg button{
+    width: 70%;
+    padding: 10px;
+    margin: 5px auto;
+}
+.read{
+    width: 100%;
+    background-color: blue;
+    padding: 10px;
+    margin: 5px auto;
+    border: 0.5px solid rgb(172, 169, 169);
+}
+#delete{
+    width: 100%;
+    background-color: red;
+    padding: 10px;
+    margin: 5px auto;
+    border: 0.5px solid rgb(172, 169, 169);
+}

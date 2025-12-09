@@ -1,0 +1,35 @@
+.boyuk{width: 70%;
+    height: 500px;
+    background-color: green;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 5px solid black;
+    
+ 
+
+
+
+
+}
+.div2{width: 10%;
+    height: 89px;
+    background-color: red;
+     border-radius: 100%;
+
+
+
+}
+.div1{width: 70%;
+    height: 40px;
+    background-color: red;
+    margin: auto;
+    display: flex;
+
+}
+.div1 button{ width: 10%;
+    height: 30px;
+    margin: auto;
+    
+}
